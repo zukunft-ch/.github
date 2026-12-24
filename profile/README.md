@@ -1,5 +1,10 @@
 <p align="center">
-  <a href="https://die-zukunft.ch"><img src="https://raw.githubusercontent.com/zukunft-ch/assets/main/github/social-die-zukunft.ch.png" width="100%" alt="die zukunft. Eine neue Schweizer Partei"></a>
+  <a href="https://die-zukunft.ch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <img alt="Die Zukunft. Eine neue Schweizer Partei. Wir bauen sie." src="assets/banner-light.png" width="100%">
+    </picture>
+  </a>
 </p>
 
 # Die Zukunft. Wir bauen sie.
@@ -18,11 +23,16 @@ Künstliche Intelligenz und Robotik können Wohlstand für alle schaffen. Wir wo
 - [Programm](https://die-zukunft.ch/programm/): dreizehn Pfeiler, von Souveräner KI bis Sprache & Verständigung
 - [Zukunftslabor](https://die-zukunft.ch/zukunftslabor/): Daten, Modelle und Methodik hinter unseren Vorschlägen
 
+<p align="center">
+  <a href="https://die-zukunft.ch"><img src="assets/website.png" alt="Startseite von die-zukunft.ch mit dem Drahtgitter-Kreuz" width="720"></a>
+</p>
+
 ## Repositories
 
 | Repository | Inhalt |
 |---|---|
 | [die-zukunft.ch](https://github.com/zukunft-ch/die-zukunft.ch) | Website in DE/FR/IT/EN (Zola), inkl. Sprachdomains [le-futur.ch](https://le-futur.ch) und [il-futuro.ch](https://il-futuro.ch) |
+| [zukunftslabor](https://github.com/zukunft-ch/zukunftslabor) | Offene Forschungswerkstatt: Daten, Code und Diagramme hinter jeder Notiz |
 | [avenir](https://github.com/zukunft-ch/avenir) | Das Website-Theme: Drahtgitter-Kreuz, Pins, adressierbares Manifest |
 | [assets](https://github.com/zukunft-ch/assets) | Markenbausteine: Würfelkreuz-Icon, Favicons, OG- und GitHub-Bilder |
 | [the-future.world](https://github.com/zukunft-ch/the-future.world) | The Future, die weltweite Bewegung |
